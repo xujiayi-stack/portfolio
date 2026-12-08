@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work | Joyce Xu</title>
+    <meta name="description" content="Design and web development projects by Joyce Xu.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <a class="skip" href="#main">Skip to main content</a>
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="index.html">Joyce Xu</a>
+            <nav class="site-nav" aria-label="Main">
+                <ul>
+                    <li><a href="work.html" aria-current="page">Work</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <div class="title-band">
+            <section class="page-title container work-title">
+                <div>
+                    <p class="eyebrow">Work</p>
+                    <h1>Selected <span class="highlight">projects</span></h1>
+                    <p class="lead">Service design, apps, physical products, product research, and websites. Choose a type to narrow the list.</p>
+                </div>
+                <ul class="stats" aria-label="Portfolio at a glance">
+                    <li><strong>6</strong> projects</li>
+                    <li><strong>4</strong> disciplines</li>
+                    <li><strong>2</strong> universities</li>
+                </ul>
+            </section>
+        </div>
+
+        <section class="container work-list" aria-label="Project list">
+            <!-- Original feature for the final project: project filter (see js/main.js) -->
+            <form id="filter-form" action="#">
+                <fieldset class="filter">
+                    <legend>Show projects by type</legend>
+                    <div class="filter-options">
+                        <span><input type="radio" name="type" id="type-all" value="all" checked><label for="type-all">All</label></span>
+                        <span><input type="radio" name="type" id="type-ux" value="ux"><label for="type-ux">UX / UI Design</label></span>
+                        <span><input type="radio" name="type" id="type-product" value="product"><label for="type-product">Product Design</label></span>
+                        <span><input type="radio" name="type" id="type-research" value="research"><label for="type-research">Research &amp; Product</label></span>
+                        <span><input type="radio" name="type" id="type-web" value="web"><label for="type-web">Web Development</label></span>
+                    </div>
+                </fieldset>
+            </form>
+            <p id="filter-status" class="filter-status" aria-live="polite">Showing 6 of 6 projects</p>
+
+            <div class="project-grid work-grid">
+                <article class="card project" data-type="research">
+                    <a href="changenotes.html" tabindex="-1" aria-hidden="true"><img src="images/changenotes-thumb.jpg" alt="" width="900" height="600"></a>
+                    <h2><a href="changenotes.html">ChangeNotes</a></h2>
+                    <p class="meta">Product Discovery · SI 511</p>
+                    <p class="summary">A coding notebook that helps students learning with AI build real fundamentals, with class-level insights for instructors.</p>
+                </article>
+                <article class="card project" data-type="web">
+                    <a href="elo-website.html" tabindex="-1" aria-hidden="true"><img src="images/elo-thumb.jpg" alt="" width="900" height="600"></a>
+                    <h2><a href="elo-website.html">Engaged Learning Office Website</a></h2>
+                    <p class="meta">Web Design · Front-end Development · Accessibility</p>
+                    <p class="summary">A responsive, accessible resource website for UMSI students, built with semantic HTML, CSS Grid, and JavaScript.</p>
+                </article>
+                <article class="card project" data-type="ux product">
+                    <a href="bike-sharing.html" tabindex="-1" aria-hidden="true"><img src="images/bike-thumb.jpg" alt="" width="900" height="600"></a>
+                    <h2><a href="bike-sharing.html">Bike-sharing System in the Future</a></h2>
+                    <p class="meta">Service Design · UX Design · Product Design</p>
+                    <p class="summary">A credit scoring platform, a repair-order app, and a mobile maintenance vehicle that make shared bikes last longer and cost less to maintain.</p>
+                </article>
+                <article class="card project" data-type="ux">
+                    <a href="emberguard.html" tabindex="-1" aria-hidden="true"><img src="images/emberguard-thumb.jpg" alt="" width="900" height="600"></a>
+                    <h2><a href="emberguard.html">Emberguard</a></h2>
+                    <p class="meta">UI/UX Design · Interaction Design</p>
+                    <p class="summary">A real-time wildfire monitoring and early-warning app with tailored alerts for residents and emergency teams.</p>
+                </article>
+                <article class="card project" data-type="product ux">
+                    <a href="tidal-bloom.html" tabindex="-1" aria-hidden="true"><img src="images/tidal-thumb.jpg" alt="" width="900" height="600"></a>
+                    <h2><a href="tidal-bloom.html">Tidal Bloom</a></h2>
+                    <p class="meta">Environmental Design · Material Design · UX Design</p>
+                    <p class="summary">A biodegradable oyster-shell device that slowly releases material to locally ease ocean acidification around coral.</p>
+                </article>
+                <article class="card project" data-type="product ux">
+                    <a href="spellbrick.html" tabindex="-1" aria-hidden="true"><img src="images/spellbrick-thumb.jpg" alt="" width="900" height="600"></a>
+                    <h2><a href="spellbrick.html">Spellbrick</a></h2>
+                    <p class="meta">Product Design · Children's Education Toy</p>
+                    <p class="summary">A smart toy and tablet game that helps children aged 3 to 10 build communication and social skills through play.</p>
+                </article>
+                <!-- To add a project, copy one <article> above and change the text, image, link,
+                     and data-type (ux, product, research, web, or more than one separated by spaces). -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year">2026</span> Joyce Xu. Built with HTML, CSS, and JavaScript.</p>
+            <ul>
+                <li><a href="https://github.com/xujiayi-stack">GitHub</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
