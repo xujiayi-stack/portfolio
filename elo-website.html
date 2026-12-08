@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engaged Learning Office Website | Joyce Xu</title>
+    <meta name="description" content="A responsive, accessible resource website for UMSI students, built with semantic HTML, CSS Grid, and JavaScript.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <a class="skip" href="#main">Skip to main content</a>
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="index.html">Joyce Xu</a>
+            <nav class="site-nav" aria-label="Main">
+                <ul>
+                    <li><a href="work.html" aria-current="page">Work</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <article>
+            <div class="case-header-wrap">
+            <div class="case-header container">
+                <p class="eyebrow">Web Design · Front-end Development · Accessibility</p>
+                <h1>Engaged Learning Office Website</h1>
+                <p class="lead">A responsive, accessible resource website for UMSI students, built with semantic HTML, CSS Grid, and JavaScript.</p>
+                <dl class="case-meta">
+                    <div><dt>Role</dt><dd>Designer and front-end developer</dd></div>
+                    <div><dt>Year</dt><dd>2026</dd></div>
+                    <div><dt>Course</dt><dd>SI 539 Complex Web Design</dd></div>
+                    <div><dt>Tools</dt><dd>HTML, CSS Grid, JavaScript, axe, WAVE</dd></div>
+                </dl>
+            </div>
+            </div>
+
+            <figure class="case-hero container">
+                <img src="images/elo-cover.jpg" alt="The Engaged Learning Office website shown on a desktop browser and a phone, with navy and maize navigation buttons and the UMSI logo." width="2000" height="780">
+            </figure>
+
+            <div class="case-body container">
+                <section>
+                    <h2>The challenge</h2>
+                    <p>The UMSI Engaged Learning Office wanted a website that guides students through each stage of an engaged learning project, instead of a long list of links and documents.</p>
+                </section>
+                <section>
+                    <h2>Process</h2>
+                    <p>I built the site in three rounds, getting feedback after each one:</p>
+                    <ul>
+                        <li>Semantic HTML first: content, landmarks, navigation, and alt text with no styling.</li>
+                        <li>A mobile-first design as the default layout.</li>
+                        <li>Tablet and desktop layouts with CSS Grid and <code>min-width</code> media queries, plus a custom 404 page.</li>
+                    </ul>
+                </section>
+                <section>
+                    <h2>Guided features</h2>
+                    <p>To make the site feel guided, I added a short &ldquo;Find Your Stage&rdquo; question on the home page. JavaScript reads the answer and points students to the right page, and the result is announced to screen reader users.</p>
+                </section>
+                <section>
+                    <h2>Accessibility</h2>
+                    <p>Every page has a skip link, clear focus styles, labeled form controls, and strong color contrast. I tested each page with axe DevTools, WAVE, and keyboard-only navigation.</p>
+                </section>
+                <section>
+                    <h2>What I learned</h2>
+                    <p>Building mobile first made the larger layouts easier, because I only had to add what changes. I also learned that accessibility is easier to build in from the start than to fix later.</p>
+                </section>
+                <section>
+                    <h2>See it live</h2>
+                    <p>Visit the <a href="https://xujiayi-stack.github.io/client_project_f26/">Engaged Learning Office website</a>.</p>
+                </section>
+            </div>
+
+            <nav class="case-next container" aria-label="More projects">
+                <a class="text-link" href="changenotes.html">&larr; Previous: ChangeNotes</a>
+                <a class="text-link" href="bike-sharing.html">Next: Bike-sharing System in the Future &rarr;</a>
+            </nav>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year">2026</span> Joyce Xu. Built with HTML, CSS, and JavaScript.</p>
+            <ul>
+                <li><a href="https://github.com/xujiayi-stack">GitHub</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

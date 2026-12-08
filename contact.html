@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Joyce Xu</title>
+    <meta name="description" content="Send Joyce Xu a message.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <a class="skip" href="#main">Skip to main content</a>
+    <header class="site-header">
+        <div class="container">
+            <a class="brand" href="index.html">Joyce Xu</a>
+            <nav class="site-nav" aria-label="Main">
+                <ul>
+                    <li><a href="work.html">Work</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-title container">
+            <p class="eyebrow">Contact</p>
+            <h1>Let's talk.</h1>
+            <p class="lead">Interested in working together, or want to know more about a project? Send me a message and I will reply as soon as I can.</p>
+        </section>
+
+        <div class="container contact-grid">
+            <section aria-label="Contact form">
+                <p>Fields marked with <span class="required">*</span> are required.</p>
+                <br>
+                <form action="https://formspree.io/f/mvkrgnbr" method="post">
+                    <div class="field">
+                        <label for="name">Your name <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" autocomplete="name" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">Email address <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                    <fieldset class="choices">
+                        <legend>I am a... <span class="required">*</span></legend>
+                        <div>
+                            <input type="radio" id="role-recruiter" name="role" value="recruiter" required>
+                            <label for="role-recruiter">Recruiter or hiring manager</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="role-peer" name="role" value="peer">
+                            <label for="role-peer">Classmate or colleague</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="role-other" name="role" value="other">
+                            <label for="role-other">Something else</label>
+                        </div>
+                    </fieldset>
+                    <div class="field">
+                        <label for="message">Message <span class="required">*</span></label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit">Send message</button>
+                </form>
+            </section>
+
+            <aside class="note">
+                <h2>Elsewhere</h2>
+                <p>See my code on <a href="https://github.com/xujiayi-stack">GitHub</a> or download my <a href="resume.pdf">resume (PDF)</a>.</p>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year">2026</span> Joyce Xu. Built with HTML, CSS, and JavaScript.</p>
+            <ul>
+                <li><a href="https://github.com/xujiayi-stack">GitHub</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
